@@ -1,0 +1,9 @@
+model,pooled_accuracy,balanced_macro_accuracy,invalid_answers_%,most_picked_letter_%
+Llama-3-8B,40.11,41.42,0.0,59.09
+Llama-3.1-8B,33.61,35.23,0.0,49.14
+Qwen2.5-7B,45.16,50.51,0.0,38.39
+Gemma-2-9B,42.24,44.57,0.0,30.34
+Mistral-7B-v0.3,41.31,44.44,0.0,48.21
+Aya-Expanse-8B,55.68,64.4,0.0,30.21
+InkubaLM-0.4B,17.91,19.7,0.0,100.0
+Lugha-Llama-8B,41.53,45.83,0.0,43.74
