@@ -1,0 +1,17 @@
+# Notebooks 01-04 and 06 (model inference and result tables)
+transformers
+accelerate
+bitsandbytes
+torch
+pandas
+numpy
+scikit-learn
+matplotlib
+openpyxl
+tqdm
+huggingface_hub
+
+# Notebook 05 (translation scoring): install in a separate environment
+# sacrebleu
+# bert-score
+# transformers<5
